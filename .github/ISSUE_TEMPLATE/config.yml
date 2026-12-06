@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Help for institutions
+    url: mailto:hello@vikusviewer.org
+    about: Setup, hosting or adaptation of VIKUS Viewer for your collection
+  - name: Security problem
+    url: https://github.com/vikusviewer/.github/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately, not in a public issue
