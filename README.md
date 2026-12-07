@@ -1,4 +1,4 @@
-![VIKUS Viewer](https://vikusviewer.fh-potsdam.de/assets/teaser.png)
+![VIKUS Viewer](https://vikusviewer.org/assets/teaser.jpg)
 
 # VIKUS Viewer
 
