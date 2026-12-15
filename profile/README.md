@@ -27,7 +27,8 @@ The full documentation is in the [vikus-viewer README](https://github.com/vikusv
 
 ## Get involved
 
-- **Questions and ideas:** open an issue in the relevant repository.
+- **Questions, ideas and your own projects:** join the [discussions](https://github.com/orgs/vikusviewer/discussions).
+- **Bugs:** open an issue in the relevant repository.
 - **Contributing:** see our [contributing guide](https://github.com/vikusviewer/.github/blob/main/CONTRIBUTING.md).
 - **Using VIKUS Viewer in your institution, or want to support its development?** Write to [hello@vikusviewer.org](mailto:hello@vikusviewer.org).
 

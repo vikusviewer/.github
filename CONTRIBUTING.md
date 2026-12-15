@@ -5,8 +5,8 @@ Thank you for your interest in VIKUS Viewer. Contributions of all kinds are welc
 ## Before you start
 
 - **Found a bug?** Open an issue in the repository it concerns. Include the browser, a link to the affected viewer if it is public, and the relevant part of your `config.json`.
-- **Have an idea?** Open an issue first and describe the use case. For larger changes this saves you work, because we can agree on the direction before you write code.
-- **Have a question about using the viewer?** See [SUPPORT.md](SUPPORT.md).
+- **Have an idea?** Start a discussion under [Ideas](https://github.com/orgs/vikusviewer/discussions/categories/ideas) or open an issue first, and describe the use case. For larger changes this saves you work, because we can agree on the direction before you write code.
+- **Have a question about using the viewer?** Ask in the [Q&A discussions](https://github.com/orgs/vikusviewer/discussions/categories/q-a), see also [SUPPORT.md](SUPPORT.md).
 
 ## Pull requests
 

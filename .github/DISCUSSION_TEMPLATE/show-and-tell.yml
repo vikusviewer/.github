@@ -1,0 +1,27 @@
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Show a collection, an adaptation or a tool you built with VIKUS Viewer. With your consent we are happy to list it on [vikusviewer.org](https://vikusviewer.org).
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: Where can we see it?
+      placeholder: https://
+    validations:
+      required: false
+  - type: textarea
+    id: about
+    attributes:
+      label: About the project
+      description: Which collection and institution, how many objects, and what did you adapt or learn along the way?
+    validations:
+      required: true
+  - type: checkboxes
+    id: listing
+    attributes:
+      label: Listing
+      options:
+        - label: This project may be listed on vikusviewer.org

@@ -1,5 +1,11 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Question about using VIKUS Viewer
+    url: https://github.com/orgs/vikusviewer/discussions/categories/q-a
+    about: Ask the community about setup, configuration and hosting
+  - name: Idea or wish
+    url: https://github.com/orgs/vikusviewer/discussions/categories/ideas
+    about: Discuss an idea before it becomes a feature request
   - name: Help for institutions
     url: mailto:hello@vikusviewer.org
     about: Setup, hosting or adaptation of VIKUS Viewer for your collection

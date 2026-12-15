@@ -1,0 +1,20 @@
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share ideas for VIKUS Viewer here, including wishes for version 2. Ideas that find agreement become issues in the repository they concern.
+  - type: textarea
+    id: usecase
+    attributes:
+      label: What do you want to do?
+      description: Describe the use case and the collection you have in mind, rather than only the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How could it work?
+      description: A sketch, a config.json example or a link to something similar is welcome.
+    validations:
+      required: false

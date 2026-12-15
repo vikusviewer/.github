@@ -8,7 +8,9 @@
 
 ## Questions and problems
 
-Open an issue in the repository your question concerns. Please search the existing issues first, since many setup questions have been answered there.
+Ask in the [Q&A discussions](https://github.com/orgs/vikusviewer/discussions/categories/q-a). Please search the existing discussions and issues first, since many setup questions have been answered there.
+
+If something is broken, open an issue in the repository it concerns.
 
 ## Help for institutions
 

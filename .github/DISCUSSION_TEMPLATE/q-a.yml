@@ -1,0 +1,34 @@
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask anything about setting up, configuring or hosting VIKUS Viewer. English and German are both welcome.
+        If something is clearly broken, please open an issue in the repository it concerns instead.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and where are you stuck?
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part is it about?
+      options:
+        - Viewer (vikus-viewer)
+        - Preparing images (vikus-viewer-script)
+        - IIIF (vikus-IIIF-generator)
+        - Data and configuration (config.json, data.csv, timeline.csv)
+        - Hosting and deployment
+        - Something else
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: A link to your viewer if it is public, the relevant part of your config.json, error messages from the browser console or the script.
+    validations:
+      required: false
